@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fauget – Flower Shop</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, Helvetica, sans-serif;}
+    body{background:#f6f9fc;color:#333;}
+    a{text-decoration:none;color:inherit;}
+
+    /* NAVBAR */
+    header{background:#fff;padding:15px 8%;display:flex;align-items:center;justify-content:space-between;}
+    .logo{font-size:22px;font-weight:bold;color:#f97316;}
+    nav ul{list-style:none;display:flex;gap:25px;align-items:center;}
+    nav ul li{font-size:14px;}
+
+    /* BANNER */
+    .banner{display:flex;align-items:center;justify-content:space-between;padding:60px 8%;gap:40px;}
+    .banner-text{max-width:500px;}
+    .banner-text h1{font-size:40px;margin-bottom:15px;}
+    .banner-text span{color:#f97316;}
+    .banner-text p{font-size:14px;line-height:1.6;color:#555;}
+    .banner-img img{width:380px;}
+
+    /* PLANTS SECTION */
+    .plants{text-align:center;padding:60px 8%;}
+    .plants h2{font-size:28px;margin-bottom:10px;}
+    .plants h2 span{color:#f97316;}
+    .plants p{font-size:14px;color:#666;margin-bottom:40px;}
+    .plant-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;}
+    .card{background:#fff;padding:15px;border-radius:6px;}
+    .card img{width:100%;}
+    .card h4{margin:10px 0 5px;font-size:15px;}
+    .card p{font-size:14px;font-weight:bold;}
+    .card button{margin-top:10px;width:100%;padding:8px;border:none;background:#f97316;color:#fff;font-size:13px;cursor:pointer;}
+
+    /* PLANT LOVER */
+    .lover{display:flex;align-items:center;gap:40px;padding:60px 8%;}
+    .lover-img{position:relative;}
+    .lover-img img{width:420px;}
+    .badge{position:absolute;top:-20px;right:-20px;width:90px;}
+    .lover-text h2{font-size:26px;margin-bottom:15px;}
+    .lover-text ul{font-size:14px;color:#555;line-height:1.8;}
+
+    /* DEALS */
+    .deals{text-align:center;padding:60px 8%;}
+    .deal-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:30px;}
+    .deal img{width:100%;border-radius:8px;}
+
+    /* JOIN */
+    .join{background:url('assets/news-letter-bg.png') center/cover no-repeat;padding:80px 8%;text-align:center;color:#fff;}
+    .join h2{font-size:28px;margin-bottom:20px;}
+    .join-box{display:flex;justify-content:center;max-width:450px;margin:0 auto;}
+    .join-box input{flex:1;padding:10px;border:none;}
+    .join-box button{padding:10px 20px;border:none;background:#f97316;color:#fff;}
+
+    /* FOOTER */
+    footer{background:#fff;padding:40px 8%;display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;}
+    footer ul{list-style:none;font-size:14px;line-height:2;color:#555;}
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      nav ul li:not(:last-child){display:none;}
+      .banner{flex-direction:column;}
+      .banner-img img{width:100%;}
+      .plant-grid{grid-template-columns:repeat(2,1fr);}
+      .lover{flex-direction:column;}
+      .badge{display:none;}
+      .deal-grid{grid-template-columns:1fr;}
+      footer{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="assets/logo.png" alt="Fauget Logo" style="height:30px;"></div>
+  <nav>
+    <ul>
+      <li>Home</li>
+      <li>Shop</li>
+      <li>About</li>
+      <li>🛒 Cart (56)</li>
+    </ul>
+  </nav>
+</header>
+
+<section class="banner">
+  <div class="banner-text">
+    <h1>ALWAYS <span>FRESH</span><br/>FLOWERS</h1>
+    <p>Indulge your senses with the beauty and fragrance of our fresh flower shop.</p>
+  </div>
+  <div class="banner-img">
+    <img src="assets/hero-flower.png" />
+  </div>
+</section>
+
+<section class="plants">
+  <h2>Our <span>Plants</span></h2>
+  <p>Fresh flowers for every occasion</p>
+  <div class="plant-grid">
+    <!-- 8 Cards -->
+    <div class="card"><img src="assets/sample-flower-image.png"><h4>Lily Blossom</h4><p>20 USD</p><button>Add to Cart</button></div>
+    <div class="card"><img src="assets/sample-flower-image.png"><h4>Lily Blossom</h4><p>20 USD</p><button>Add to Cart</button></div>
+    <div class="card"><img src="assets/sample-flower-image.png"><h4>Lily Blossom</h4><p>20 USD</p><button>Add to Cart</button></div>
+    <div class="card"><img src="assets/sample-flower-image.png"><h4>Lily Blossom</h4><p>20 USD</p><button>Add to Cart</button></div>
+    <div class="card"><img src="assets/sample-flower-image.png"><h4>Lily Blossom</h4><p>20 USD</p><button>Add to Cart</button></div>
+    <div class="card"><img src="assets/sample-flower-image.png"><h4>Lily Blossom</h4><p>20 USD</p><button>Add to Cart</button></div>
+    <div class="card"><img src="assets/sample-flower-image.png"><h4>Lily Blossom</h4><p>20 USD</p><button>Add to Cart</button></div>
+    <div class="card"><img src="assets/sample-flower-image.png"><h4>Lily Blossom</h4><p>20 USD</p><button>Add to Cart</button></div>
+  </div>
+</section>
+
+<section class="lover">
+  <div class="lover-img">
+    <img src="assets/hero-flower.png" />
+    <img src="Desktop - 1.jpg" class="badge" src="assets/trusted-badge.png" />
+  </div>
+  <div class="lover-text">
+    <h2>Flower & Plants Lover</h2>
+    <ul>
+      <li>Fresh and handpicked flowers</li>
+      <li>Trusted by plant lovers</li>
+      <li>Perfect for all occasions</li>
+    </ul>
+  </div>
+</section>
+
+<section class="deals">
+  <h2>Latest Deals</h2>
+  <div class="deal-grid">
+    <div class="deal"><img src="assets/sample-flower-image.png"></div>
+    <div class="deal"><img src="assets/sample-flower-image.png"></div>
+  </div>
+</section>
+
+<section class="join">
+  <h2>Join the colorful Bunch</h2>
+  <div class="join-box">
+    <input type="email" placeholder="Write email" />
+    <button>Subscribe</button>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <div class="logo">Fauget</div>
+    <p style="font-size:14px;color:#555;">Fresh flower shop</p>
+  </div>
+  <ul>
+    <li>Home</li>
+    <li>Features</li>
+    <li>Pricing</li>
+  </ul>
+  <ul>
+    <li>FAQ</li>
+    <li>Privacy Policy</li>
+    <li>Terms</li>
+  </ul>
+</footer>
+
+</body>
+</html>
